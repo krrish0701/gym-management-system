@@ -5,7 +5,7 @@ def get_context(context):
         frappe.throw(_("You must be logged in to view this page"), frappe.PermissionError)
 
     try:
-        member_name = frappe.get_value("Gym Member", {"user_id": frappe.session.user}, "name")
+        member_name = frappe.get_value("Gym Member", {"user": frappe.session.user}, "name")
         member = frappe.get_doc("Gym Member", member_name)
     except frappe.DoesNotExistError:
         member = None 

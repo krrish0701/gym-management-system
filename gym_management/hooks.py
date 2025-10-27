@@ -5,6 +5,9 @@ app_description = "A system to manage gym memberships, trainers, and classes."
 app_email = "darjikrish03@gmail.com"
 app_license = "mit"
 
+
+app_404 = "gym_management.www.404.html"
+
 # Apps
 # ------------------
 

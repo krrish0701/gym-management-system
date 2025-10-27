@@ -112,7 +112,8 @@
    "fieldname": "user",
    "fieldtype": "Link",
    "label": "User",
-   "options": "User"
+   "options": "User",
+   "user_permission": 1
   },
   {
    "fieldname": "membership_status",
