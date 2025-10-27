@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:exercise_name",
+ "creation": "2025-10-21 16:26:41.026595",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "exercise_name",
+  "sets",
+  "reps",
+  "rest_period",
+  "description"
+ ],
+ "fields": [
+  {
+   "description": "Name of the exercise.",
+   "fieldname": "exercise_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Exercise Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "Number of sets.",
+   "fieldname": "sets",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Sets",
+   "reqd": 1
+  },
+  {
+   "description": "Repetitions per set.",
+   "fieldname": "reps",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Reps",
+   "reqd": 1
+  },
+  {
+   "description": "Rest time in seconds between sets.",
+   "fieldname": "rest_period",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Rest Period (s)",
+   "reqd": 1
+  },
+  {
+   "description": "Instructions or notes for the exercise.",
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-21 16:55:09.371553",
+ "modified_by": "Administrator",
+ "module": "Gym Management System",
+ "name": "Gym Workout Plan Exercise",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

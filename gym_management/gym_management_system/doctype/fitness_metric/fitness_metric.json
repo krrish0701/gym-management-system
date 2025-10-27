@@ -1,0 +1,63 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-21 14:29:18.619343",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "date",
+  "weight",
+  "calories_intake",
+  "body_fat_percentage",
+  "notes"
+ ],
+ "fields": [
+  {
+   "description": "The date the metric was recorded.",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "description": "Member's body weight in kilograms.",
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "label": "Weight (kg)"
+  },
+  {
+   "description": "Number of calories consumed on this day.",
+   "fieldname": "calories_intake",
+   "fieldtype": "Int",
+   "label": "Calories Intake"
+  },
+  {
+   "description": "Body fat percentage.",
+   "fieldname": "body_fat_percentage",
+   "fieldtype": "Float",
+   "label": "Body Fat Percentage (%)"
+  },
+  {
+   "description": "Any additional notes from the member or trainer.",
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-21 14:33:19.260508",
+ "modified_by": "Administrator",
+ "module": "Gym Management System",
+ "name": "Fitness Metric",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

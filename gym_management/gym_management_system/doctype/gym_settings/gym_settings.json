@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:gym_name",
+ "creation": "2025-10-21 17:36:36.190436",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "gym_name",
+  "locker_fee",
+  "enable_weekly_emails"
+ ],
+ "fields": [
+  {
+   "description": "The official name of the gym.",
+   "fieldname": "gym_name",
+   "fieldtype": "Data",
+   "label": "Gym Name"
+  },
+  {
+   "description": "Default monthly fee for booking a locker.",
+   "fieldname": "locker_fee",
+   "fieldtype": "Currency",
+   "label": "Locker Fee (Monthly)"
+  },
+  {
+   "default": "0",
+   "description": "Master switch for sending weekly summary emails.",
+   "fieldname": "enable_weekly_emails",
+   "fieldtype": "Check",
+   "label": "Enable Weekly Emails"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-10-21 18:03:51.755219",
+ "modified_by": "Administrator",
+ "module": "Gym Management System",
+ "name": "Gym Settings",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,46 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+<div class="container my-5">
+    <h1>My Gym Profile</h1>
+    <hr>
+    {% if member %}
+        <h3>Welcome, {{ member.full_name }}!</h3>
+
+        <div class="card my-4">
+            <div class="card-header">
+                <h4>Active Plan</h4>
+            </div>
+            <div class="card-body">
+                {% if active_plan %}
+                    <p><strong>Plan ID:</strong> {{ active_plan.name }}</p>
+                    <p><strong>Expires On:</strong> {{ active_plan.end_date }}</p>
+                    <p><strong>Remaining Days:</strong> <span class="badge bg-success">{{ active_plan.remaining_days }}</span></p>
+                {% else %}
+                    <p class="text-muted">No active membership plan.</p>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="card my-4">
+            <div class="card-header">
+                <h4>Allocated Trainer</h4>
+            </div>
+            <div class="card-body">
+                {% if trainer_info %}
+                    <p><strong>Name:</strong> {{ trainer_info.full_name }}</p>
+                    <p><strong>Contact:</strong> {{ trainer_info.contact_number }}</p>
+                    <p><strong>Specialization:</strong> {{ trainer_info.specialization }}</p>
+                {% else %}
+                    <p class="text-muted">No professional trainer subscribed.</p>
+                {% endif %}
+            </div>
+        </div>
+
+    {% else %}
+        <div class="alert alert-warning">
+            Your user account is not linked to a Gym Member profile.
+        </div>
+    {% endif %}
+</div>
+{% endblock %}
